@@ -1,0 +1,26 @@
+#!/bin/sh
+# VSRC launcher for AI-client plugins (macOS / Linux).
+#
+# This plugin contains NO VSRC program code. It only starts the VSRC MCP server
+# that the official, signature-verified installer from https://vsrc.pages.dev
+# placed on this computer. VSRC itself refuses to run without a valid license.
+#
+# Lookup order: $VSRC_MCP (if you set it) -> ~/.local/bin/vsrc-mcp -> common
+# system bin directories. The plugin's own bin/ directory is never searched,
+# so this script cannot call itself.
+
+for c in "${VSRC_MCP:-}" "$HOME/.local/bin/vsrc-mcp" /usr/local/bin/vsrc-mcp /opt/homebrew/bin/vsrc-mcp; do
+  if [ -n "$c" ] && [ -x "$c" ] && [ -f "$c" ]; then
+    exec "$c" "$@"
+  fi
+done
+
+cat >&2 <<'MSG'
+VSRC is not installed on this computer.
+Install it with the official installer, then sign in once with `vsrc-activate`:
+  macOS / Linux: curl -fsSL https://vsrc.pages.dev/install-linux.sh | bash   (Linux)
+                 https://vsrc.pages.dev  (macOS download)
+VSRC がこのPCに入っていません。https://vsrc.pages.dev の公式インストーラーで導入し、
+`vsrc-activate` で一度だけ端末認証してください。
+MSG
+exit 127

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "vsrc": {
+      "command": "vsrc-mcp"
+    }
+  }
+}

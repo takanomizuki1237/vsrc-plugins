@@ -1,0 +1,11 @@
+{
+  "name": "vsrc",
+  "version": "1.0.0",
+  "description": "Let Gemini CLI see and operate your own computer screen with VSRC — Vision Sound Remote Connector (local MCP server; license required).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "vsrc": {
+      "command": "vsrc-mcp"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vsrc",
+  "version": "1.0.0",
+  "description": "Let your AI assistant see and operate your own computer screen with VSRC — Vision Sound Remote Connector (local MCP server; license required).",
+  "author": {
+    "name": "Takano Mizuki",
+    "url": "https://vsrc.pages.dev"
+  },
+  "homepage": "https://vsrc.pages.dev",
+  "repository": "https://github.com/takanomizuki1237/vsrc-plugins",
+  "license": "MIT",
+  "keywords": [
+    "screen",
+    "computer-use",
+    "desktop",
+    "automation",
+    "mcp",
+    "remote-control"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "VSRC",
+        "shortDescription": "See and operate your own computer screen",
+        "longDescription": "VSRC (Vision Sound Remote Connector) is a local MCP server that lets the assistant take screenshots of your own computer and operate it with the mouse and keyboard. It runs only on your machine and only with a valid VSRC license; screen contents are never sent to the VSRC server. This plugin contains no program code: it starts the copy of VSRC that the official, signature-verified installer from vsrc.pages.dev placed on your computer.",
+        "developerName": "Takano Mizuki",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Take a screenshot with VSRC and tell me what is on my screen."
+        ],
+        "brandColor": "#E60012",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "websiteURL": "https://vsrc.pages.dev",
+        "supportURL": "https://github.com/takanomizuki1237/vsrc-plugins/issues",
+        "privacyPolicyURL": "https://vsrc.pages.dev/legal/privacy.html",
+        "termsOfServiceURL": "https://vsrc.pages.dev/legal/terms.html"
+      }
+    },
+    "com.nousresearch.hermes": {
+      "servers": {
+        "vsrc": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
