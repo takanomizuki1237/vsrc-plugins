@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "vsrc",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Let your AI assistant see and operate your own computer screen with VSRC — Vision Sound Remote Connector (local MCP server; license required).",
   "author": {
     "name": "Takano Mizuki",
