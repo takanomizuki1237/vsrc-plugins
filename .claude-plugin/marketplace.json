@@ -2,7 +2,8 @@
   "name": "vsrc",
   "owner": {
     "name": "Takano Mizuki",
-    "url": "https://vsrc.pages.dev"
+    "url": "https://vsrc.pages.dev",
+    "email": "takanomizuki.official@gmail.com"
   },
   "plugins": [
     {
@@ -11,7 +12,16 @@
       "description": "See and operate your own computer screen with VSRC — Vision Sound Remote Connector (local MCP server; license required).",
       "version": "1.1.0",
       "category": "productivity",
-      "homepage": "https://vsrc.pages.dev"
+      "homepage": "https://vsrc.pages.dev",
+      "author": {
+        "name": "Takano Mizuki",
+        "email": "takanomizuki.official@gmail.com"
+      },
+      "license": "MIT"
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Official marketplace for VSRC — let your AI assistant see and operate your own computer screen.",
+    "version": "1.1.0"
+  }
 }
