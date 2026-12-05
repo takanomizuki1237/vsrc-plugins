@@ -11,6 +11,8 @@ on:
       - 'tools/check_manifest_parity.py'
       - 'tests/test_manifest_parity.py'
       - 'tests/test_remote_skill_transport_disclosure.py'
+      - 'tests/test_launcher_self_loop.py'
+      - 'bin/vsrc-mcp'
       - 'skills/vsrc/SKILL.md'
       - '.github/workflows/manifest-parity.yml'
   push:
@@ -25,6 +27,8 @@ on:
       - 'tools/check_manifest_parity.py'
       - 'tests/test_manifest_parity.py'
       - 'tests/test_remote_skill_transport_disclosure.py'
+      - 'tests/test_launcher_self_loop.py'
+      - 'bin/vsrc-mcp'
       - 'skills/vsrc/SKILL.md'
       - '.github/workflows/manifest-parity.yml'
 

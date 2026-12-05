@@ -6,11 +6,14 @@
 # placed on this computer. VSRC itself refuses to run without a valid license.
 #
 # Lookup order: $VSRC_MCP (if you set it) -> ~/.local/bin/vsrc-mcp -> common
-# system bin directories. The plugin's own bin/ directory is never searched,
-# so this script cannot call itself.
+# system bin directories. Skip any candidate that is this launcher (same inode),
+# including VSRC_MCP overrides and symlinks, to prevent recursive exec.
 
 for c in "${VSRC_MCP:-}" "$HOME/.local/bin/vsrc-mcp" /usr/local/bin/vsrc-mcp /opt/homebrew/bin/vsrc-mcp; do
   if [ -n "$c" ] && [ -x "$c" ] && [ -f "$c" ]; then
+    if [ "$c" -ef "$0" ]; then
+      continue
+    fi
     exec "$c" "$@"
   fi
 done
