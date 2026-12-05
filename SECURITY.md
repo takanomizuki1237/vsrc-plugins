@@ -12,9 +12,17 @@
 
 - Runs locally as an MCP server over stdio. It exposes screenshot, mouse,
   keyboard and microphone tools to the AI client that started it.
-- Contacts `https://vsrc.pages.dev` only to check and renew the license
-  (machine-bound, Ed25519-signed) and to check for signed updates.
-- Screen images, keystrokes and recordings are never uploaded by VSRC.
+- For **local stdio use**, contacts `https://vsrc.pages.dev` to check or
+  renew the machine-bound, Ed25519-signed license and to check for signed
+  updates. Screenshots and local input travel to the AI client over stdio,
+  not through the VSRC cloud remote-control relay. The AI provider may still
+  receive content the user chooses to share with that AI.
+- **VSRC Manage (remote MCP) is a separate cloud-relayed mode.** Authorized
+  screen/window captures and remote input requests pass through VSRC's
+  Cloudflare service to the connected AI client. A captured image may be
+  available through a single-use, expiring URL. Handle that URL as sensitive.
+  Review the [Privacy Policy](https://vsrc.pages.dev/legal/privacy.html)
+  and remote access permissions before enabling cloud control.
 
 ## Reporting a vulnerability
 
