@@ -3,7 +3,7 @@
   "mcpServers": {
     "vsrc": {
       "type": "stdio",
-      "command": "./bin/vsrc-mcp"
+      "command": "vsrc-mcp"
     }
   }
 }
