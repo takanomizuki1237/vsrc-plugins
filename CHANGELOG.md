@@ -9,5 +9,9 @@
   plugin and marketplace, Gemini CLI extension, Grok Build plugin, OpenCode
   config snippet, VSRC safety skill and macOS/Linux launcher.
 
+## 1.1.1
+
+- Claude 側の表示名と説明を ChatGPT と同じ内容にそろえた（VSRC | Vision Sound Remote Connector）。動作の変更はなし。
+
 ## 1.1.0
 - Document window listing and per-app window capture (local_windows, window: targets) and the allowed/denied app rules. No code changes; VSRC itself provides the tools.

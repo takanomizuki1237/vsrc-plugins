@@ -1,7 +1,7 @@
 {
   "name": "vsrc",
-  "version": "1.1.0",
-  "description": "Let Claude see and operate your own computer screen with VSRC — Vision Sound Remote Connector (local MCP server; license required).",
+  "version": "1.1.1",
+  "description": "VSRC | Vision Sound Remote Connector — view screens, read on-screen text, and use mouse and keyboard controls from Claude on supported computers you've connected and authorized.",
   "author": {
     "name": "Takano Mizuki",
     "url": "https://vsrc.pages.dev",
