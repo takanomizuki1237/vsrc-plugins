@@ -5,9 +5,19 @@ description: Use when the user asks you to look at or operate their own computer
 
 # VSRC — safe use of screen control
 
-VSRC is a local MCP server that lets you see and operate the user's own computer
-(screenshots, mouse, keyboard, microphone). It runs only on the user's machine,
-only with a valid license, and never sends screen contents to the VSRC server.
+VSRC lets an authorized AI client see and operate the owner's computer
+(screenshots, mouse, keyboard, microphone). It requires a valid license.
+
+VSRC has two distinct transport modes:
+- **Local stdio MCP:** The local MCP process runs on the owner's computer.
+- **Remote connection (VSRC Manage):** Screenshots and authorized control requests
+  may be relayed through the VSRC service to the remote AI client. Remote
+  captures may be provided as temporary, single-use image URLs. Treat those URLs
+  as sensitive and do not forward them into unrelated logs or conversations.
+
+Do not claim the remote path is exclusively local or that no screen contents
+pass through VSRC infrastructure. Before remote use, respect the owner's
+device, window/app sharing policy and the current service privacy terms.
 
 ## Before the first action
 

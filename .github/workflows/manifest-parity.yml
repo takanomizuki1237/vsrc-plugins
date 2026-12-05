@@ -1,4 +1,4 @@
-name: VSRC plugin manifest parity
+name: VSRC plugin source integrity
 on:
   pull_request:
     paths:
@@ -10,6 +10,8 @@ on:
       - 'opencode/**'
       - 'tools/check_manifest_parity.py'
       - 'tests/test_manifest_parity.py'
+      - 'tests/test_remote_skill_transport_disclosure.py'
+      - 'skills/vsrc/SKILL.md'
       - '.github/workflows/manifest-parity.yml'
   push:
     branches: [main]
@@ -22,6 +24,8 @@ on:
       - 'opencode/**'
       - 'tools/check_manifest_parity.py'
       - 'tests/test_manifest_parity.py'
+      - 'tests/test_remote_skill_transport_disclosure.py'
+      - 'skills/vsrc/SKILL.md'
       - '.github/workflows/manifest-parity.yml'
 
 permissions:
