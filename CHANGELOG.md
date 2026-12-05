@@ -11,3 +11,5 @@
 
 ## 1.1.0
 - Document window listing and per-app window capture (local_windows, window: targets) and the allowed/denied app rules. No code changes; VSRC itself provides the tools.
+## 1.1.1 — 2026-12-05
+- Fix portable MCP startup on Windows by resolving the installer-provided `vsrc-mcp` through the platform executable search instead of invoking the bundled POSIX launcher directly.
