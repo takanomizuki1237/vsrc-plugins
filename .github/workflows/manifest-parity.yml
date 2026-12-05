@@ -1,0 +1,39 @@
+name: VSRC plugin manifest parity
+on:
+  pull_request:
+    paths:
+      - 'plugin.json'
+      - 'mcp.json'
+      - '.mcp.json'
+      - 'gemini-extension.json'
+      - '.claude-plugin/**'
+      - 'opencode/**'
+      - 'tools/check_manifest_parity.py'
+      - 'tests/test_manifest_parity.py'
+      - '.github/workflows/manifest-parity.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'plugin.json'
+      - 'mcp.json'
+      - '.mcp.json'
+      - 'gemini-extension.json'
+      - '.claude-plugin/**'
+      - 'opencode/**'
+      - 'tools/check_manifest_parity.py'
+      - 'tests/test_manifest_parity.py'
+      - '.github/workflows/manifest-parity.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check plugin versions and portable MCP commands
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 tools/check_manifest_parity.py
