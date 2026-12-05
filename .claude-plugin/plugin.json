@@ -1,6 +1,6 @@
 {
   "name": "vsrc",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "VSRC | Vision Sound Remote Connector — view screens, read on-screen text, and use mouse and keyboard controls from Claude on supported computers you've connected and authorized.",
   "author": {
     "name": "Takano Mizuki",
